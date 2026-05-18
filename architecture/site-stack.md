@@ -20,8 +20,8 @@ status: published
 ```
 qradiomics.com/
 ├── content/
-│   ├── posts/           # 51 blog posts (page bundles)
-│   ├── projects/        # 6 jetpack-portfolio items
+│   ├── posts/           # 51 published blog posts (+ 2 drafts under _drafts/)
+│   ├── projects/        # 7 project pages (including the qradiomics repo page)
 │   ├── profile/         # CV page
 │   └── cad/             # Lung CAD intro page
 ├── themes/PaperMod/     # git submodule

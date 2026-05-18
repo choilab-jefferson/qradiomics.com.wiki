@@ -5,6 +5,7 @@
 **Live URL:** https://www.qradiomics.com
 **Stack:** Hugo 0.150 + PaperMod theme, GitHub Pages auto-deploy
 **Source migration:** WordPress.com XML export → `wordpress-export-to-markdown` → Hugo content/
+**Current content:** 51 published posts, 7 projects, 2 standalone pages, ~90 image assets
 
 ## Roles
 - **PI / Site owner:** Wookjin Choi
@@ -12,7 +13,7 @@
 - **CDN / Hosting:** GitHub Pages (Let's Encrypt)
 
 ## Layers
-- `content/` — site Markdown (posts, projects, profile, cad)
+- `content/` — site Markdown (51 published posts, 7 projects, profile, cad)
 - `static/` — favicon, logo, CNAME for custom domain
 - `themes/PaperMod/` — git submodule
 - `layouts/shortcodes/` — custom Hugo shortcodes (slideshare)
@@ -20,6 +21,6 @@
 - `.github/workflows/hugo.yml` — build & deploy
 
 ## Categories (Layer 2)
-- [Architecture](architecture/_context.md) — stack, build pipeline, content conventions
-- [Migration](migration/_context.md) — WP→Hugo conversion runbook, domain cutover plan
-- [Protocols](protocols/) — LLM-Wiki Protocol (canonical lives in nexus repo)
+- [Architecture](architecture) — stack, build pipeline, content conventions
+- [Migration](migration) — WP→Hugo conversion runbook, domain cutover plan
+- [Protocols](protocols) — LLM-Wiki Protocol (canonical lives in nexus repo)

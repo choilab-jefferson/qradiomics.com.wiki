@@ -1,14 +1,15 @@
 # qradiomics.com Wiki
 
-LLM-Wiki (LTM) for the Qualia Radiomics website migration and operation.
+LLM-Wiki for the Qualia Radiomics site migration and operation.
 
 ## Entry points
-- [_context.md](_context.md) — project context, stack, roles
-- [_sidebar.md](_sidebar.md) — navigation
-- [log.md](log.md) — chronological decisions and notes
-- [protocols/](protocols/) — engineering protocols
+- [_context](_context) — project context and roles
+- [Architecture](architecture) — site stack and content layout
+- [Migration](migration) — conversion and cutover runbooks
+- [Protocols](protocols) — inherited Nexus wiki protocol
 
-## Quick links
-- **Production:** https://www.qradiomics.com
-- **Repo:** https://github.com/choilab-jefferson/qradiomics.com
-- **Original WP site:** https://qradiomics.com (active until Nov 2026)
+## Current site snapshot
+- Hugo 0.150 + PaperMod on GitHub Pages
+- Live: https://www.qradiomics.com
+- Legacy apex: https://qradiomics.com (WordPress until Nov 2026)
+- Content: 51 published posts, 7 projects, 2 standalone pages, ~90 images

@@ -1,10 +1,10 @@
-- [Home](home.md)
-- [Context](_context.md)
-- [Log](log.md)
+- [Home](home)
+- [Context](_context)
+- [Log](log)
 - **Architecture**
-  - [Site Stack](architecture/site-stack.md)
+  - [Site Stack](architecture/site-stack)
 - **Migration**
-  - [WordPress → Hugo](migration/wordpress-to-hugo.md)
-  - [Domain Cutover (Nov 2026)](migration/domain-cutover.md)
+  - [WordPress → Hugo](migration/wordpress-to-hugo)
+  - [Domain Cutover (Nov 2026)](migration/domain-cutover)
 - **Protocols**
-  - [LLM-Wiki Protocol](protocols/LLM-Wiki-Protocol.md)
+  - [LLM-Wiki Protocol](protocols/LLM-Wiki-Protocol)

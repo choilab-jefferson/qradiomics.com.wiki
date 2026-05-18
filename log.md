@@ -24,3 +24,8 @@
 - Initialized `wiki/` submodule against `choilab-jefferson/qradiomics.com.wiki.git`.
 - Seeded Layer-1 entries (`_context.md`, `home.md`, `_sidebar.md`, `log.md`).
 - Created `architecture/` and `migration/` categories per Hybrid LLM-Wiki Pattern (bridge page + `_context.md` + topic files).
+
+## 2026-05-18 — Site inventory refresh
+- Rechecked the live content tree and aligned wiki summaries with the current site state.
+- Current site snapshot: 51 published posts, 7 projects, 2 standalone pages, ~90 image assets.
+- Added the `qradiomics` project page to the documented site inventory.
