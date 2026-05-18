@@ -6,5 +6,7 @@
 - **Migration**
   - [WordPress → Hugo](wordpress-to-hugo)
   - [Domain Cutover (Nov 2026)](domain-cutover)
+- **Content Corpus**
+  - [ASTRO 2026 — CBCT Radiomics Line](astro-2026-cbct-radiomics)
 - **Protocols**
   - [LLM-Wiki Protocol](LLM-Wiki-Protocol)
