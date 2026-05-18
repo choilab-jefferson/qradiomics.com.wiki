@@ -1,0 +1,25 @@
+# qradiomics.com — Wiki Context
+
+**Project:** Qualia Radiomics website (Hugo static site)
+**Repo:** `choilab-jefferson/qradiomics.com`
+**Live URL:** https://www.qradiomics.com
+**Stack:** Hugo 0.150 + PaperMod theme, GitHub Pages auto-deploy
+**Source migration:** WordPress.com XML export → `wordpress-export-to-markdown` → Hugo content/
+
+## Roles
+- **PI / Site owner:** Wookjin Choi
+- **Domain registration:** WordPress.com (until Nov 2026, then evaluate Cloudflare transfer)
+- **CDN / Hosting:** GitHub Pages (Let's Encrypt)
+
+## Layers
+- `content/` — site Markdown (posts, projects, profile, cad)
+- `static/` — favicon, logo, CNAME for custom domain
+- `themes/PaperMod/` — git submodule
+- `layouts/shortcodes/` — custom Hugo shortcodes (slideshare)
+- `migration/` — one-shot WP→Hugo conversion tooling (regenerable)
+- `.github/workflows/hugo.yml` — build & deploy
+
+## Categories (Layer 2)
+- [Architecture](architecture/_context.md) — stack, build pipeline, content conventions
+- [Migration](migration/_context.md) — WP→Hugo conversion runbook, domain cutover plan
+- [Protocols](protocols/) — LLM-Wiki Protocol (canonical lives in nexus repo)
