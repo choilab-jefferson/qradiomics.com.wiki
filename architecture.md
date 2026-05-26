@@ -9,7 +9,7 @@ last_updated: 2026-05-17
 How the qradiomics.com site is built and deployed.
 
 ## Topics
-- [Site Stack — Hugo + PaperMod + GitHub Pages](architecture/site-stack)
+- [Site Stack — Hugo + PaperMod + GitHub Pages](architecture/site-stack.md)
 
 ---
-*Agent entry point: [_context](_context)*
+*Agent entry point: [_context](_context.md)*

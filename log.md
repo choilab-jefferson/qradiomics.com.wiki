@@ -35,4 +35,4 @@
 - ASTRO 2026 banner downloaded from `astro.confex.com` as cover image; duplicate inline banner removed after PaperMod rendered it twice with TOC sandwiched between.
 - Added Pradeep Bhetwal acknowledgement (foundational data-collection + initial-model contributions; departed lab before submission); cited his two 2025 first-author abstracts (AAPM 2025 — *Medical Physics* 52(10):e700597; ASTRO 2025 — *IJROBP* 123(1):e719) as prior work.
 - Added Varian funding statement; bidirectional cross-link with the 2023 Varian funding post.
-- Created **content-corpus** wiki category to hold publication-level project context (funding, authorship, prior-work chain, boilerplate snippets) — first entry: [`content-corpus/astro-2026-cbct-radiomics`](content-corpus/astro-2026-cbct-radiomics).
+- Created **content-corpus** wiki category to hold publication-level project context (funding, authorship, prior-work chain, boilerplate snippets) — first entry: [`content-corpus/astro-2026-cbct-radiomics`](content-corpus/astro-2026-cbct-radiomics.md).

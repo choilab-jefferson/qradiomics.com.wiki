@@ -9,8 +9,8 @@ last_updated: 2026-05-17
 WordPress.com → Hugo on GitHub Pages. The story, the tools used, and the plan for the apex-domain cutover.
 
 ## Topics
-- [WordPress → Hugo conversion runbook](migration/wordpress-to-hugo)
-- [Domain cutover plan (Nov 2026)](migration/domain-cutover)
+- [WordPress → Hugo conversion runbook](migration/wordpress-to-hugo.md)
+- [Domain cutover plan (Nov 2026)](migration/domain-cutover.md)
 
 ---
-*Agent entry point: [_context](_context)*
+*Agent entry point: [_context](_context.md)*

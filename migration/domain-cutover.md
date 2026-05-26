@@ -20,7 +20,7 @@ Domain registration lives at WordPress.com. GitHub org verified ownership of `qr
 ## Cutover sequence (run no later than late October 2026)
 
 ### Step 1 — Mirror PDFs and rewrite old links
-Per [wordpress-to-hugo](wordpress-to-hugo) sections 4 & 5. Once WP hosting is off, any `https://qradiomics.com/wp-content/...` link 404s. Must be done **before** Step 2.
+Per [wordpress-to-hugo](wordpress-to-hugo.md) sections 4 & 5. Once WP hosting is off, any `https://qradiomics.com/wp-content/...` link 404s. Must be done **before** Step 2.
 
 ### Step 2 — Switch GitHub Pages custom domain to apex
 ```bash

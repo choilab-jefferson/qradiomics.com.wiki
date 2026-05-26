@@ -1,19 +1,19 @@
 ---
-title: Migration — Agent Index
-audience: agent
-last_updated: 2026-05-17
+title: "Migration Context"
+last_updated: 2026-05-26
+status: auto-generated
 ---
 
-# Migration (Layer 2)
+# Migration Context (Layer 2: Domain Orientation)
 
-WordPress.com → Hugo + GitHub Pages migration for qradiomics.com. Read these before re-running conversion, re-importing content, or planning the final cutover.
+> **Context**: Auto-synced domain index.
 
-## Files
-- [wordpress-to-hugo](wordpress-to-hugo) — one-shot conversion runbook, tooling choices, content corrections, shortcode mapping
-- [domain-cutover](domain-cutover) — Nov 2026 DNS transition plan from WP-hosted apex to GitHub Pages
+## Documents
 
-## State (as of 2026-05-17)
-- Conversion **complete**: 51 published posts, 7 projects, 2 pages, ~90 image assets
-- Staging deploy **live** at https://www.qradiomics.com (HTTPS, custom domain verified)
-- Original WP site **still serving** apex `qradiomics.com` until Nov 2026
-- Cutover **pending** user decision on domain registrar (keep WP / transfer to Cloudflare)
+| Document | Summary |
+| :--- | :--- |
+| [domain-cutover.md](domain-cutover.md) | Domain Cutover Plan |
+| [wordpress-to-hugo.md](wordpress-to-hugo.md) | WordPress → Hugo Conversion Runbook |
+
+---
+*Last Sync: 2026-05-26 16:37:23*

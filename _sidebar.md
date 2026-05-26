@@ -1,12 +1,12 @@
-- [Home](Home)
-- [Context](_context)
-- [Log](log)
+- [Home](Home.md)
+- [Context](_context.md)
+- [Log](log.md)
 - **Architecture**
-  - [Site Stack](site-stack)
+  - [Site Stack](architecture/site-stack.md)
 - **Migration**
-  - [WordPress → Hugo](wordpress-to-hugo)
-  - [Domain Cutover (Nov 2026)](domain-cutover)
+  - [WordPress → Hugo](migration/wordpress-to-hugo.md)
+  - [Domain Cutover (Nov 2026)](migration/domain-cutover.md)
 - **Content Corpus**
-  - [ASTRO 2026 — CBCT Radiomics Line](astro-2026-cbct-radiomics)
+  - [ASTRO 2026 — CBCT Radiomics Line](content-corpus/astro-2026-cbct-radiomics.md)
 - **Protocols**
-  - [LLM-Wiki Protocol](LLM-Wiki-Protocol)
+  - [LLM-Wiki Protocol](protocols/LLM-Wiki-Protocol.md)

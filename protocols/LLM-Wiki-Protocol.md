@@ -7,7 +7,7 @@ version: '1.1'
 
 # LLM-Wiki Protocol (v0.34)
 
-> **Context**: Operational standard for [Nexus LTM](_context). Implements Ecosystem Vision. Defined by Tooling Spec.
+> **Context**: Operational standard for [Nexus LTM](_context.md). Implements Ecosystem Vision. Defined by Tooling Spec.
 
 The LLM-Wiki Protocol defines how Nexus agents interact with the Long-Term Memory (LTM) store. It ensures that knowledge is proactively distilled, tiered for efficiency, and maintained as the definitive **Source of Truth**.
 
@@ -129,7 +129,7 @@ To maintain system integrity, every Bridge Page must include:
 - `audience: user` in the frontmatter.
 - A descriptive table of contents linking to all files in the category.
 - **Mandatory Footer**: A standard pointer to the agent's entry point:
-  `--- *Agent entry point: [_context](_context)*` (relative to the Bridge Page in root)
+  `--- *Agent entry point: [_context](_context.md)*` (relative to the Bridge Page in root)
 
 ### 6.3 Directory Layout
 

@@ -3,7 +3,7 @@
 LLM-Wiki for the Qualia Radiomics site migration and operation.
 
 ## Entry points
-- [_context](_context) — project context and roles
+- [_context](_context.md) — project context and roles
 - [Architecture](architecture) — site stack and content layout
 - [Migration](migration) — conversion and cutover runbooks
 - [Protocols](protocols) — inherited Nexus wiki protocol

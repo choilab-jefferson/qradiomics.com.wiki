@@ -1,15 +1,18 @@
 ---
-title: Protocols — Agent Index
-audience: agent
-last_updated: 2026-05-17
+title: "Protocols Context"
+last_updated: 2026-05-26
+status: auto-generated
 ---
 
-# Protocols (Layer 2)
+# Protocols Context (Layer 2: Domain Orientation)
 
-Engineering protocols inherited from the Nexus ecosystem. These files are **mirrored** from the canonical Nexus wiki (`~/gitRepos/nexus/wiki/protocols/`) — do not edit here; update upstream and re-mirror.
+> **Context**: Auto-synced domain index.
 
-## Files
-- [LLM-Wiki-Protocol](LLM-Wiki-Protocol) — v0.37; how this wiki is organized and maintained
+## Documents
 
-## Upstream
-Source of truth: https://github.com/choilab-jefferson/nexus.wiki/blob/master/protocols/LLM-Wiki-Protocol.md
+| Document | Summary |
+| :--- | :--- |
+| [LLM-Wiki-Protocol.md](LLM-Wiki-Protocol.md) | LLM-Wiki Protocol (v0.37) |
+
+---
+*Last Sync: 2026-05-26 16:37:23*

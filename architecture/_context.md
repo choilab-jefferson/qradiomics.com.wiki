@@ -1,20 +1,18 @@
 ---
-title: Architecture — Agent Index
-audience: agent
-last_updated: 2026-05-17
+title: "Architecture Context"
+last_updated: 2026-05-26
+status: auto-generated
 ---
 
-# Architecture (Layer 2)
+# Architecture Context (Layer 2: Domain Orientation)
 
-Site architecture for qradiomics.com. Pull this before touching the build, deploy pipeline, or content structure.
+> **Context**: Auto-synced domain index.
 
-## Files
-- [site-stack](site-stack) — Hugo + PaperMod stack, content layout, deploy pipeline
+## Documents
 
-## Quick facts
-- **SSG:** Hugo 0.150 extended, theme [PaperMod](https://github.com/adityatelange/hugo-PaperMod) via git submodule
-- **Hosting:** GitHub Pages (Actions workflow `.github/workflows/hugo.yml`)
-- **Custom domain:** `www.qradiomics.com` (HTTPS enforced, Let's Encrypt auto-issued)
-- **Content categories:** `posts/` (51 published, 2 drafts), `projects/` (7 project pages), `profile/` (CV), `cad/` (intro)
-- **Page bundles:** every post/project is `<slug>/index.md` + `images/` for portability
-- **Shortcodes:** `slideshare` custom + Hugo built-in `youtube`/`vimeo`
+| Document | Summary |
+| :--- | :--- |
+| [site-stack.md](site-stack.md) | Site Stack |
+
+---
+*Last Sync: 2026-05-26 16:37:23*
