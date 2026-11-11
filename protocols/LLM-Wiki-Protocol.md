@@ -1,6 +1,6 @@
 ---
 title: LLM-Wiki Protocol (v0.37)
-last_updated: 2026-05-12
+last_updated: 2026-11-11
 status: published
 version: '1.1'
 ---
@@ -360,3 +360,32 @@ After `nexus doctor`, the agent must report each finding with severity (`ok` / `
 ---
 *Reference: concept/llm-wiki-ecosystem.md*
 *See also: LLM-Wiki Tools*
+
+
+---
+## Dream Note - 2026-11-11
+## Supplementary notes: open questions and cross-references
+
+### Version labeling is inconsistent
+The page carries three different version markers:
+- Front matter `title`: `v0.37`
+- H1 heading: `v0.34`
+- Front matter `version`: `'1.1'`
+
+Section tags run v0.32, v0.36 and v0.37. The page does not document how front-matter `version` (1.1) relates to the protocol version (v0.xx), or whether the H1 is simply stale. Treat the H1 as likely outdated until confirmed.
+
+### Cross-references to resolve
+- The context banner and the layer table cite "Ecosystem Vision", "Tooling Spec", "Memory Policy", "Agent-Bus Protocol", "Git Branch Policy" and "LLM-Wiki Tools" without paths. Only `_context.md` is linked. File locations for these are undocumented in this page.
+- The Ref column in the §4 command table points to "Spec" with no link or path.
+- §5.1 references `feedback_diagnostic_no_wiki` as the default for filing query answers. The page does not say where this lives (a memory entry, a policy file, or something else).
+- §3.5 links `../integrations/claude-code.md` while also stating the convention `wiki/integrations/<provider>.md`. Only Claude Code is catalogued, although Gemini, OpenCode and Hermes are named as providers in the same section. Whether catalog pages for those three exist or are still to be written is undocumented.
+
+### Rule interactions worth stating
+- **§3.4 vs §5.1:** Retention (3 days) and "flag for deletion after promotion" govern `raw/`, and §5.1 classifies writes into `raw/` as auto. The page does not say whether deletion from `raw/` is auto or explicit, or which agent performs it.
+- **§3.3 vs §5.1:** §3.3 says the Librarian "distills" raw logs into Wiki pages, while §5.1 makes `nexus wiki promote` explicit-only. §5 step 3 has the Librarian run `/wiki-ingest` to promote insights, but §4 defines `ingest` as distilling raw logs and §5.1 treats `ingest` as raw-only and `promote` as the structured-tree write. The mapping between `/wiki-ingest` and `nexus wiki promote` is unclear; the page lists no `/wiki-promote` protocol command in §4.
+- **§3.2 vs §2:** The Layer 1 path `../_context.md` is relative to a domain directory, so the layering assumes the reader starts inside a domain folder. Behavior for pages at the wiki root is undocumented.
+
+### Open questions
+- How is "signed-off agent task" (§5.1) recorded or verified? The page says it must name the target file but not where that authorization lives (issue, bus message, other).
+- Who triggers pre-merge CI lint, and is CI considered an explicit authority for lint-driven edits, or only for reporting?
+- §5.2 is truncated in the supplied page, so source locations beyond `wiki/raw/sessions/<provider>` could not be reviewed.
