@@ -1,6 +1,6 @@
 ---
 title: Domain Cutover Plan
-last_updated: 2026-05-17
+last_updated: 2026-11-29
 status: planned
 ---
 
@@ -96,3 +96,32 @@ If anything breaks during Step 3 (DNS change):
 - [ ] WordPress.com export taken again (final snapshot, archived locally)
 - [ ] DNS TTL lowered to 300s ~24 h before cutover
 - [ ] Cert provisioning verified working on `www.` (proves Pages can issue for the zone)
+
+
+---
+## Dream Note - 2026-11-29
+## Supplementary notes: Domain Cutover Plan
+
+### Cross-references implied by the plan
+
+- **[wordpress-to-hugo](wordpress-to-hugo.md), sections 4 and 5** are a hard prerequisite for Step 1. The plan cites those sections for PDF mirroring and link rewriting, but does not say where the mirrored files live beyond "page bundles." Confirm the bundle layout there before starting, since the apex switch makes any missed `wp-content` URL a permanent 404.
+- The deploy workflow named in Step 5 is **"Deploy Hugo site to Pages"** in `choilab-jefferson/qradiomics.com`. If that workflow is renamed, the `gh workflow run` command in Step 5 breaks silently with a "workflow not found" error.
+
+### Ordering and risk observations
+
+- **Step 2 precedes Step 3, so there is a window where the repo claims the apex but DNS still points at WordPress.** Pages will report a DNS-check failure for the custom domain during that interval. The plan does not say whether this is harmless; it is undocumented what the live `www.` site does in that window (whether it keeps serving or redirects to a not-yet-resolving apex). Worth testing on a throwaway repo before the real cutover.
+- **The CNAME file location is unverified here.** Step 2 writes `static/CNAME`, which assumes Hugo copies `static/` to the site root. The plan does not state whether the current deploy already uses this file for `www.qradiomics.com`.
+- **Step 5's redeploy exists because asset URLs embed the base URL.** This implies the Hugo `baseURL` (or equivalent) must also be changed from `www.` to the apex. The plan never lists that config change as a step; it is undocumented where `baseURL` is set or when it is updated. Treat this as a likely gap.
+- **The pre-cutover checklist's last item** (cert verified on `www.`) is a sanity check on Pages issuance, but it does not prove the apex cert will issue, because apex issuance requires the A/AAAA records to resolve first.
+
+### Open questions
+
+- **Who holds the WordPress.com account credentials and the EPP/auth code?** The transfer path depends on unlocking the domain; nothing in the page names an owner.
+- **Transfer vs. stay:** the page recommends Cloudflare but does not record a decision. If transfer is chosen, the ~5-day ICANN window must finish before the November expiry, which pushes the real deadline earlier than "late October." Under that plan, start the transfer well ahead of Step 1.
+- **Does the transfer interact with hosting expiry?** The page says to transfer before cancelling hosting for zero DNS gap, but does not state whether the registration itself renews or lapses independently of the hosting plan. Verify in the WordPress.com account.
+- **Email:** the page covers web records only. If `qradiomics.com` receives mail (MX records), replacing the apex records or changing DNS provider could disrupt it. MX/SPF/DKIM status is undocumented; check before Step 3.
+- **Redirect behavior:** the plan says "both apex and www should work," but does not specify which is canonical or whether one redirects to the other. GitHub Pages handles this automatically for the configured custom domain; the intended canonical host is undocumented.
+
+### Housekeeping
+
+- The page is marked `status: planned` with `last_updated: 2026-05-17`. Update both when any step is executed, and record the actual cutover date and the old WordPress apex records (the rollback section depends on having them saved, but the page does not record where).
